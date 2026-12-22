@@ -1,5 +1,5 @@
-# Boxbox! se ha mudado
+# Boxbox! has moved
 
-El juego está ahora en https://boxboxgame.github.io/ y su código en https://github.com/boxboxgame/boxboxgame.github.io.
+Play it at https://boxboxgame.github.io/. The code lives at https://github.com/boxboxgame/boxboxgame.github.io.
 
-Esta página solo lleva a la dirección nueva y conserva los enlaces de sala ya enviados.
+This page only redirects to the new address and keeps room links working.

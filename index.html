@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Boxbox! se ha mudado</title>
+<title>Boxbox! has moved</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <style>
@@ -12,13 +12,13 @@ a{display:inline-block;margin-top:14px;padding:12px 22px;border-radius:8px;backg
 </head>
 <body>
 <main>
-<p id="t">Boxbox! tiene dirección nueva.</p>
-<a id="ir" href="https://boxboxgame.github.io/">Ir al juego</a>
+<p id="t">Boxbox! has a new address.</p>
+<a id="ir" href="https://boxboxgame.github.io/">Go to the game</a>
 </main>
 <script>
 // Aviso para la dirección antigua: lleva a la nueva y conserva el código de sala (#ABCD) de los enlaces ya enviados
 const T={es:['Boxbox! tiene dirección nueva.','Ir al juego'],en:['Boxbox! has a new address.','Go to the game'],fr:['Boxbox! a une nouvelle adresse.','Aller au jeu'],de:['Boxbox! hat eine neue Adresse.','Zum Spiel']};
-const l=(navigator.languages||[navigator.language||'en']).map(x=>x.slice(0,2)).find(x=>T[x])||'en';
+const d=(navigator.language||'en').slice(0,2).toLowerCase(),l=T[d]?d:'en';
 document.documentElement.lang=l;document.getElementById('t').textContent=T[l][0];
 const a=document.getElementById('ir');a.textContent=T[l][1];
 if(/^#[A-Za-z0-9]{4}$/.test(location.hash))a.href+=location.hash;
