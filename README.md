@@ -24,6 +24,7 @@ Pulsa «Jugar en línea», crea una sala y pasa el enlace. Los navegadores se co
 ## Cambiar cosas
 
 - Los anunciantes de las vallas están en `ANUNCIOS`, los circuitos en `PISTAS` y los coches en `CATS`, todo en `index.html`.
+- La voz de radio de boxes es `sonidos/box.mp3`. Para poner otra, sustituye ese archivo por una grabación tuya con el mismo nombre (MP3 de 2 o 3 segundos).
 - La conexión está en `fuente/red.js`. Tras cambiarla: `npm install && npm run red`.
 
 ## Licencias de terceros
